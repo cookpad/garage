@@ -1,5 +1,5 @@
 # Public: mixes in CRUD controller actions to your Action Controller
-# classes to provide a simple RESTful actions that provides
+# classes to provide simple RESTful actions that provide
 # resource-based permissions with built-in integrations with
 # Doorkeeper scopes.
 #

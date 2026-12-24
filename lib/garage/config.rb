@@ -38,7 +38,7 @@ module Garage
 
     # Support distributed tracing for auth server accesses.
     #
-    # @param [Ojbect] tracer an object which implements tracer methods. See Garage::Tracer::NullTracer.
+    # @param [Object] tracer an object which implements tracer methods. See Garage::Tracer::NullTracer.
     attr_writer :tracer
     def tracer
       @tracer ||= Garage::Tracer::NullTracer

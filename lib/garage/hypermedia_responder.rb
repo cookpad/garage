@@ -20,7 +20,7 @@ module Garage
     end
 
     # Cache resource encoding result if the resource can be identified.
-    # Garage try to get resource identifier by acccess the resource
+    # Garage tries to get the resource identifier by accessing the resource
     # `#resource_identifier` or `#id`.
     def encode_to_hash(resource, *args)
       if id = get_resource_identifier(resource)
