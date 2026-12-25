@@ -22,7 +22,7 @@ module Garage
       self.responder = Garage::AppResponder
     end
 
-    # For backword compatiblility.
+    # For backward compatibility.
     def doorkeeper_token
       access_token
     end
@@ -32,7 +32,7 @@ module Garage
     end
 
     # Use this method to render 'unauthorized'.
-    # Garage user may overwrite this method to response custom unauthorized response.
+    # Garage user may overwrite this method to return a custom unauthorized response.
     # @return [Hash]
     def unauthorized_render_options(error: nil)
       { json: { status_code: 401, error: "Unauthorized (invalid token)" } }

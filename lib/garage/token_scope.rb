@@ -27,7 +27,7 @@ module Garage
 
     def self.ability(user, scopes)
       scopes = scopes.map(&:to_sym)
-      scopes = [:public] if scopes.empty? # backward compatiblity for scopes without any scope, assuming public
+      scopes = [:public] if scopes.empty? # backward compatibility for scopes without any scope, assuming public
       Ability.new(user, configuration.scopes.slice(*scopes).values)
     end
 
